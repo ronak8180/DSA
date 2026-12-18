@@ -26,3 +26,19 @@ curr.execute("SELECT * FROM STUDENT")
 data=curr.fetchall()
 for i in data:
     print(i)
+
+
+
+# Multiple records
+# data = [
+#     ("RONAK", 22, "8180829368"),
+#     ("AMIT", 23, "9876543210"),
+#     ("RAHUL", 21, "9876543211"),
+#     ("SAHIL", 24, "9876543212")
+# ]
+
+# # Insert multiple records
+# curr.executemany(
+#     "INSERT INTO STUDENT (NAME, AGE, PHONE) VALUES (?, ?, ?)",
+#     data
+# )
